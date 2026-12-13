@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Franniel III J. Santos — Applied AI, Agentic Evaluation &amp; Engineering Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Franniel III J. Santos — Cum Laude Electronics Engineering graduate, DOST-SEI Scholar, and Applied AI &amp; Agentic Systems Developer specializing in LLM fine-tuning, RAG, Dockerized coding evaluation, and structured data systems."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Franniel III J. Santos Home">
+        <span class="brand-mark" aria-hidden="true">FS</span>
+        <span class="brand-name">Franniel Santos</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#work">Work</a>
+        <a href="#approach">Approach</a>
+        <a href="#skills">Skills</a>
+        <a href="#credentials">Credentials</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Toggle dark mode"
+          title="Toggle color theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <a href="#contact" class="btn btn-primary btn-sm">Get in Touch</a>
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="mobile-menu-toggle"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="#work">Work</a>
+      <a href="#approach">Approach</a>
+      <a href="#skills">Skills</a>
+      <a href="#credentials">Credentials</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            Available for Applied AI, Agentic Eval &amp; Data/Software Engineering Roles
+          </div>
+
+          <h1 class="hero-title">
+            Building &amp; evaluating <span class="text-accent">grounded AI systems</span> that hold up under real-world constraints.
+          </h1>
+
+          <p class="hero-subtitle">
+            I’m <strong>Franniel III J. Santos</strong> — a <strong>Cum Laude</strong> Electronics Engineering graduate and <strong>DOST-SEI Scholar</strong> specializing in LLM fine-tuning, Retrieval-Augmented Generation (RAG), Dockerized agentic coding benchmarks, and structured data workflows.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#work" class="btn btn-primary">Explore Case Studies</a>
+            <button type="button" class="btn btn-secondary" id="copy-email-hero" data-copy="frannielsantosiii.01@gmail.com">
+              <span>Copy Email</span>
+            </button>
+            <button type="button" class="btn btn-ghost" id="print-portfolio" title="Save or print as PDF">
+              Save as PDF
+            </button>
+          </div>
+
+          <div class="hero-meta">
+            <span>Metro Manila, Philippines (UTC+8)</span>
+            <span class="meta-sep" aria-hidden="true">·</span>
+            <span>Open to Remote (US / EU Overlap)</span>
+            <span class="meta-sep" aria-hidden="true">·</span>
+            <span>BS Electronics Engineering, PUP</span>
+          </div>
+        </div>
+
+        <!-- Hero Snapshot Card -->
+        <aside class="hero-panel" aria-label="Key impact highlights">
+          <div class="panel-header">
+            <span class="mono-label">IMPACT SNAPSHOT</span>
+            <span class="panel-badge">2025 – 2026</span>
+          </div>
+
+          <div class="metrics-grid">
+            <div class="metric-card">
+              <div class="metric-value">92.57%</div>
+              <div class="metric-label">Exact-Match AI Accuracy</div>
+              <div class="metric-note">Qwen 2.5 (0.5B) · 1.546s avg latency</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-value">2,000</div>
+              <div class="metric-label">Digitized Records</div>
+              <div class="metric-note">Structured botanical knowledge base</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-value">35</div>
+              <div class="metric-label">Usability Test Users</div>
+              <div class="metric-note">End-to-end VR + AI QA study</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-value">Top 1000</div>
+              <div class="metric-label">EricssonEdge 3.0</div>
+              <div class="metric-note">Cum Laude · DOST-SEI Scholar</div>
+            </div>
+          </div>
+
+          <div class="panel-footer">
+            <div class="terminal-line">
+              <span class="prompt">$</span>
+              <span>focus: <strong>LLMs · RAG · Agentic Eval · Docker · Data QA</strong></span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Featured Work & Case Studies -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">SELECTED WORK</span>
+            <h2 class="section-title">Projects &amp; Engineering Experience</h2>
+            <p class="section-desc">
+              Real-world AI systems, containerized agentic evaluation workflows, and structured data initiatives—presented with strict respect for client confidentiality.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button type="button" class="filter-btn" data-filter="ai" role="tab" aria-selected="false">Applied AI</button>
+            <button type="button" class="filter-btn" data-filter="eval" role="tab" aria-selected="false">Agentic Eval &amp; QA</button>
+            <button type="button" class="filter-btn" data-filter="data" role="tab" aria-selected="false">Data &amp; Leadership</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Featured Capstone -->
+          <article class="project-card project-card-featured" data-category="ai data">
+            <div class="project-top">
+              <div class="project-tags">
+                <span class="tag tag-accent">Featured Capstone</span>
+                <span class="tag">Lead Developer</span>
+                <span class="tag tag-mono">Aug 2025 – Jun 2026</span>
+              </div>
+              <span class="project-index">01</span>
+            </div>
+
+            <div class="featured-grid featured-grid-gallery">
+              <div class="project-body">
+                <h3 class="project-title">BOTANIQ — Multimodal VR Herbarium Museum with Context-Aware AI NPC</h3>
+                <p class="project-org">Polytechnic University of the Philippines · Meta Quest 2 + Unity + Local AI</p>
+                <p class="project-summary">
+                  Co-developed <strong>BOTANIQ</strong>, an offline-capable Virtual Reality herbarium museum featuring a conversational AI NPC guide powered by <strong>Qwen 2.5 (0.5B)</strong> and Retrieval-Augmented Generation (RAG). Led LoRA fine-tuning under consumer VRAM constraints and grounded responses in <strong>2,000 digitized PUP Herbarium specimens (2011–2019)</strong>, achieving <strong>92.57% exact-match accuracy</strong> and <strong>1.546s average local latency</strong> across 35 test participants.
+                </p>
+
+                <ul class="project-highlights">
+                  <li>Fine-tuned <strong>Qwen 2.5 (0.5B)</strong> via <strong>LoRA</strong> with <strong>mixed precision</strong> and <strong>gradient accumulation</strong> on curated botanical Q&amp;A pairs, scripts, and step-by-step explanations.</li>
+                  <li>Built a local <strong>SQLite RAG</strong> knowledge base of 2,000 specimen records paired with Text-to-Speech (TTS) and Unity NPC animation for fully local VR guidance.</li>
+                  <li>Supported both <strong>Structured Guided Tour</strong> and <strong>On-Demand Guidance</strong> modes inside Meta Quest 2.</li>
+                  <li>Evaluated with <strong>35 users</strong> (Exact Match, Latency, SUS, UES, IPQ, PAD-Q), achieving <strong>92.57% accuracy</strong>, <strong>1.546s avg latency</strong>, and a statistically significant plant-awareness gain (<strong>p = .021</strong>, 4.20 vs 3.98).</li>
+                </ul>
+
+                <div class="tech-pills">
+                  <span>Qwen 2.5 (0.5B)</span>
+                  <span>LoRA Fine-Tuning</span>
+                  <span>SQLite RAG</span>
+                  <span>Mixed Precision</span>
+                  <span>Unity &amp; Meta Quest 2</span>
+                  <span>Text-to-Speech</span>
+                  <span>Local Offline AI</span>
+                  <span>QA &amp; Usability Study</span>
+                </div>
+
+                <div class="project-actions">
+                  <a
+                    href="https://drive.google.com/file/d/1w3A3k1aanJTnRXw1JpIXOVNmBKUU42O3/view?usp=drive_link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-primary btn-sm"
+                  >
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M8 5.14v14l11-7-11-7z"></path>
+                    </svg>
+                    Watch Video Preview
+                  </a>
+                  <button type="button" class="btn btn-secondary btn-sm open-modal-btn" data-modal="modal-vr-ai">
+                    Technical Case Study
+                  </button>
+                  <button type="button" class="btn btn-ghost btn-sm" id="open-botaniq-lightbox">
+                    Fullscreen Slides (8)
+                  </button>
+                </div>
+              </div>
+
+              <!-- Interactive Capstone Visual Showcase -->
+              <div class="showcase-box" id="botaniq-showcase" aria-label="BOTANIQ capstone photo gallery">
+                <div class="arch-header">
+                  <span class="mono-label">PROJECT VISUALS &amp; POSTER</span>
+                  <span class="arch-pill" id="showcase-counter">1 / 8</span>
+                </div>
+
+                <div class="showcase-stage">
+                  <button
+                    type="button"
+                    class="showcase-stage-trigger"
+                    id="showcase-stage-trigger"
+                    aria-label="Open current slide in fullscreen lightbox"
+                  >
+                    <img
+                      id="showcase-main-img"
+                      src="assets/botaniq/01-overview.jpg"
+                      alt="BOTANIQ overview banner showing a researcher wearing a Meta Quest 2 VR headset"
+                    />
+                    <span class="showcase-zoom-badge">Click to expand</span>
+                  </button>
+                  <button type="button" class="showcase-nav showcase-prev" id="showcase-prev" aria-label="Previous slide">
+                    &lsaquo;
+                  </button>
+                  <button type="button" class="showcase-nav showcase-next" id="showcase-next" aria-label="Next slide">
+                    &rsaquo;
+                  </button>
+                </div>
+
+                <div class="showcase-caption-bar">
+                  <p id="showcase-caption"><strong>Overview:</strong> BOTANIQ multimodal VR Herbarium Museum running Qwen 2.5 (0.5B) + local RAG on Meta Quest 2.</p>
+                </div>
+
+                <div class="showcase-thumbs" role="list" aria-label="Select a BOTANIQ visual">
+                  <button
+                    type="button"
+                    class="showcase-thumb is-active"
+                    data-slide="0"
+                    data-src="assets/botaniq/01-overview.jpg"
+                    data-alt="BOTANIQ overview banner showing a researcher wearing a Meta Quest 2 VR headset"
+                    data-caption="<strong>Overview:</strong> BOTANIQ multimodal VR Herbarium Museum running Qwen 2.5 (0.5B) + local RAG on Meta Quest 2."
+                    aria-label="Slide 1: Overview"
+                  >
+                    <img src="assets/botaniq/01-overview.jpg" alt="" loading="lazy" />
+                  </button>
+                  <button
+                    type="button"
+                    class="showcase-thumb"
+                    data-slide="1"
+                    data-src="assets/botaniq/04-features.jpg"
+                    data-alt="BOTANIQ VR system features showing secure login, zone selection, AI NPC guide, and interactive plant exhibits"
+                    data-caption="<strong>Live VR Screens:</strong> Session login, multi-zone herbarium halls, interactive specimen exhibits, and AI NPC guide."
+                    aria-label="Slide 2: VR System Features"
+                  >
+                    <img src="assets/botaniq/04-features.jpg" alt="" loading="lazy" />
+                  </button>
+                  <button
+                    type="button"
+                    class="showcase-thumb"
+                    data-slide="2"
+                    data-src="assets/botaniq/05-npc-guide.jpg"
+                    data-alt="BOTANIQ AI NPC botanical guide inside Zone 1 answering natural language specimen questions"
+                    data-caption="<strong>AI NPC Guide:</strong> Context-aware virtual botanical guide answering natural accession and morphology queries in real time."
+                    aria-label="Slide 3: AI NPC Guide"
+                  >
+                    <img src="assets/botaniq/05-npc-guide.jpg" alt="" loading="lazy" />
+                  </button>
+                  <button
+                    type="button"
+                    class="showcase-thumb"
+                    data-slide="3"
+                    data-src="assets/botaniq/06-rag-pipeline.jpg"
+                    data-alt="How BOTANIQ thinks: 5-step local RAG pipeline from user question to Qwen 2.5 0.5B NPC response"
+                    data-caption="<strong>RAG Pipeline:</strong> 5-step private local retrieval flow grounding Qwen 2.5 (0.5B) in verified PUP Herbarium records."
+                    aria-label="Slide 4: Local RAG Architecture"
+                  >
+                    <img src="assets/botaniq/06-rag-pipeline.jpg" alt="" loading="lazy" />
+                  </button>
+                  <button
+                    type="button"
+                    class="showcase-thumb"
+                    data-slide="4"
+                    data-src="assets/botaniq/08-research-poster.jpg"
+                    data-alt="BOTANIQ full academic thesis research poster detailing methodology, system flow, 92.57% exact-match accuracy, and 1.546s latency"
+                    data-caption="<strong>Research Poster:</strong> Full methodology, Meta Quest 2 + Unity + TTS flow, 92.57% accuracy, 1.546s latency, and p = .021 PAD-Q results."
+                    aria-label="Slide 5: Full Research Poster"
+                  >
+                    <img src="assets/botaniq/08-research-poster.jpg" alt="" loading="lazy" />
+                  </button>
+                  <button
+                    type="button"
+                    class="showcase-thumb"
+                    data-slide="5"
+                    data-src="assets/botaniq/02-problem.jpg"
+                    data-alt="Societal problem slide illustrating declining botanical awareness and physical herbarium access challenges"
+                    data-caption="<strong>Problem Context:</strong> Addressing Plant Awareness Disparity (PAD) and limited public access to physical herbaria."
+                    aria-label="Slide 6: Problem Context"
+                  >
+                    <img src="assets/botaniq/02-problem.jpg" alt="" loading="lazy" />
+                  </button>
+                  <button
+                    type="button"
+                    class="showcase-thumb"
+                    data-slide="6"
+                    data-src="assets/botaniq/03-solution.jpg"
+                    data-alt="Solution overview showing immersive VR, context-aware AI NPC, structured tours, and curated local knowledge"
+                    data-caption="<strong>Solution Design:</strong> Combining immersive VR, LoRA-tuned Qwen 2.5 (0.5B), structured guided tours, and 2,000 curated specimens."
+                    aria-label="Slide 7: Solution Design"
+                  >
+                    <img src="assets/botaniq/03-solution.jpg" alt="" loading="lazy" />
+                  </button>
+                  <button
+                    type="button"
+                    class="showcase-thumb"
+                    data-slide="7"
+                    data-src="assets/botaniq/07-impact.jpg"
+                    data-alt="Future impact slide highlighting learner empowerment, digital heritage preservation, and botanical research support"
+                    data-caption="<strong>Impact:</strong> Preserving Philippine botanical heritage digitally while making verified specimen data interactive for learners."
+                    aria-label="Slide 8: Future Impact"
+                  >
+                    <img src="assets/botaniq/07-impact.jpg" alt="" loading="lazy" />
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: DataAnnotation (NDA-Safe) -->
+          <article class="project-card project-card-featured" data-category="ai eval">
+            <div class="project-top">
+              <div class="project-tags">
+                <span class="tag tag-nda">NDA-Protected · Methodology</span>
+                <span class="tag">Freelance AI Coding Evaluator</span>
+                <span class="tag tag-mono">Nov 2026 – Present</span>
+              </div>
+              <span class="project-index">02</span>
+            </div>
+
+            <div class="featured-grid">
+              <div class="project-body">
+                <h3 class="project-title">Agentic Coding Evaluation &amp; Containerized Benchmarks</h3>
+                <p class="project-org">DataAnnotation · Freelance AI Coding Contributor &amp; Evaluator</p>
+                <p class="project-summary">
+                  Design, harden, and peer-review Dockerized software engineering tasks used to benchmark autonomous AI coding agents—combining reproducible environments, automated test verifiers, visual artifact QA, and evidence-backed trajectory auditing.
+                </p>
+
+                <ul class="project-highlights">
+                  <li>Build deterministic <strong>Docker</strong> environments pinned to exact commits with unambiguous task specs, reference solutions, and <strong>pytest / Bash</strong> verifiers.</li>
+                  <li>Harden coding benchmarks and visual-artifact tasks to eliminate flaky checks, spec leakage, and false passes.</li>
+                  <li>Audit multi-step AI agent trajectories across architecture fit, edge cases, verification rigor, and anti-fabrication checks.</li>
+                  <li>Perform technical peer reviews (Rate &amp; Review), diagnosing and repairing broken test harnesses, packaging defects, and rubric mismatches.</li>
+                </ul>
+
+                <div class="tech-pills">
+                  <span>Docker</span>
+                  <span>Python</span>
+                  <span>pytest</span>
+                  <span>Bash</span>
+                  <span>Git Diffs</span>
+                  <span>Agent Auditing</span>
+                  <span>Visual QA</span>
+                </div>
+
+                <div class="project-actions">
+                  <button type="button" class="btn btn-secondary btn-sm open-modal-btn" data-modal="modal-agentic-eval">
+                    View Evaluation Workflow
+                  </button>
+                </div>
+              </div>
+
+              <!-- Evaluation Workflow Visual Diagram -->
+              <div class="architecture-box" aria-label="Agentic Evaluation Workflow Diagram">
+                <div class="arch-header">
+                  <span class="mono-label">EVALUATION WORKFLOW</span>
+                  <span class="arch-pill">NDA-Safe Overview</span>
+                </div>
+                <svg class="arch-svg" viewBox="0 0 440 304" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Workflow from Dockerized task authoring through agent rollouts, automated tests and visual QA, to rubric auditing and peer review">
+                  <path d="M220 56V78" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="3 3"/>
+                  <path d="M112 134V160" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.5"/>
+                  <path d="M328 134V160" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.5"/>
+                  <path d="M220 220V242" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.5"/>
+
+                  <rect x="40" y="10" width="360" height="46" rx="10" class="svg-node"/>
+                  <text x="220" y="30" text-anchor="middle" class="svg-title">Reproducible Docker Task Package</text>
+                  <text x="220" y="46" text-anchor="middle" class="svg-sub">Pinned commit · Task spec · Reference oracle</text>
+
+                  <rect x="10" y="78" width="204" height="56" rx="10" class="svg-node svg-node-accent"/>
+                  <text x="112" y="101" text-anchor="middle" class="svg-title">Automated Verifiers</text>
+                  <text x="112" y="118" text-anchor="middle" class="svg-sub">pytest · Bash · Edge-case QA</text>
+
+                  <rect x="226" y="78" width="204" height="56" rx="10" class="svg-node svg-node-accent"/>
+                  <text x="328" y="101" text-anchor="middle" class="svg-title">Visual Artifact QA</text>
+                  <text x="328" y="118" text-anchor="middle" class="svg-sub">Rendered UI &amp; output checks</text>
+
+                  <rect x="40" y="160" width="360" height="60" rx="10" class="svg-node svg-node-strong"/>
+                  <text x="220" y="185" text-anchor="middle" class="svg-title">Multi-Step Trajectory Auditing</text>
+                  <text x="220" y="203" text-anchor="middle" class="svg-sub">Diff verification · Tool efficiency · Anti-fabrication</text>
+
+                  <rect x="60" y="242" width="320" height="50" rx="10" class="svg-node"/>
+                  <text x="220" y="264" text-anchor="middle" class="svg-title">Technical Peer Review &amp; Repair</text>
+                  <text x="220" y="280" text-anchor="middle" class="svg-sub">Reproducibility · Clean archive · Rubric QA</text>
+                </svg>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: PUP Herbarium Internship -->
+          <article class="project-card" data-category="data">
+            <div class="project-top">
+              <div class="project-tags">
+                <span class="tag">Data Internship</span>
+                <span class="tag tag-mono">Aug 2025 – Oct 2025</span>
+              </div>
+              <span class="project-index">03</span>
+            </div>
+
+            <h3 class="project-title">Herbarium Record Digitization &amp; Metadata Standardization</h3>
+            <p class="project-org">Polytechnic University of the Philippines Herbarium · Intern</p>
+            <p class="project-summary">
+              Transformed physical botanical archive records into clean, searchable digital datasets—laying the structured metadata foundation later used to power our 2,000-record AI retrieval system.
+            </p>
+
+            <ul class="project-highlights">
+              <li>Digitized herbarium specimens and standardized metadata schemas in <strong>Google Sheets</strong> to improve record consistency and searchability.</li>
+              <li>Validated and cleaned specimen records to eliminate discrepancies for research and collection management.</li>
+              <li>Organized digital specimen files and cataloging workflows to streamline retrieval and documentation accuracy.</li>
+            </ul>
+
+            <div class="tech-pills">
+              <span>Data Validation</span>
+              <span>Metadata Management</span>
+              <span>Record Digitization</span>
+              <span>Google Workspace</span>
+              <span>Inventory Tracking</span>
+            </div>
+
+            <div class="project-actions">
+              <button type="button" class="btn btn-secondary btn-sm open-modal-btn" data-modal="modal-herbarium-data">
+                Read Data Workflow
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 4: Leadership & Technical Education -->
+          <article class="project-card" data-category="data">
+            <div class="project-top">
+              <div class="project-tags">
+                <span class="tag">Leadership &amp; Workshops</span>
+                <span class="tag tag-mono">Aug 2025 – Jun 2026</span>
+              </div>
+              <span class="project-index">04</span>
+            </div>
+
+            <h3 class="project-title">Technical Workshops &amp; Academic Program Leadership</h3>
+            <p class="project-org">PUP Electronics Engineering Student Organization · VP for Academic Affairs</p>
+            <p class="project-summary">
+              Led academic programming, hands-on electronics workshops, and technical competitions for engineering students—translating technical fundamentals into clear, accessible learning experiences.
+            </p>
+
+            <ul class="project-highlights">
+              <li>Facilitated introductory technical workshops on core electronic components (including resistors and circuit basics).</li>
+              <li>Spearheaded academic and extracurricular competitions—electronics engineering quiz bees, essay writing, and photography.</li>
+              <li>Directed academic recognition ceremonies and managed participant registration, event logistics, and communications.</li>
+            </ul>
+
+            <div class="tech-pills">
+              <span>Program Facilitation</span>
+              <span>Team Leadership</span>
+              <span>Technical Communication</span>
+              <span>Event Logistics</span>
+              <span>Cross-Functional Ops</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Engineering Approach -->
+    <section class="section section-alt" id="approach">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">HOW I WORK</span>
+            <h2 class="section-title">Engineering Principles for Reliable AI</h2>
+          </div>
+        </div>
+
+        <div class="pillars-grid">
+          <div class="pillar-card">
+            <span class="pillar-num">01</span>
+            <h3>Grounded Data Before Model Tweaks</h3>
+            <p>
+              Cleaning specimen metadata at the PUP Herbarium taught me that RAG and fine-tuning are only as trustworthy as the underlying knowledge base. I fix schemas, edge cases, and source-of-truth records first.
+            </p>
+          </div>
+          <div class="pillar-card">
+            <span class="pillar-num">02</span>
+            <h3>Pragmatic Optimization Under Constraints</h3>
+            <p>
+              Whether fine-tuning Qwen2.5 on consumer GPUs via LoRA, mixed precision, and gradient accumulation or building lean Docker test containers, I engineer solutions that run reliably on real hardware.
+            </p>
+          </div>
+          <div class="pillar-card">
+            <span class="pillar-num">03</span>
+            <h3>Evidence Over Guesswork</h3>
+            <p>
+              Every claim should trace to a concrete test output, log, or diff. From auditing AI coding trajectories to verifying 35-user VR usability logs, I treat evaluation and anti-hallucination checks as first-class engineering.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">CAPABILITIES</span>
+            <h2 class="section-title">Technical Stack &amp; Core Skills</h2>
+          </div>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3>AI &amp; Machine Learning</h3>
+            <div class="skill-list">
+              <span>Large / Small Language Models (Qwen2.5)</span>
+              <span>Retrieval-Augmented Generation (RAG)</span>
+              <span>LoRA Fine-Tuning</span>
+              <span>GPU Optimization (Mixed Precision, Gradient Accumulation)</span>
+              <span>Prompt &amp; Rubric Engineering</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3>Agentic Evaluation &amp; Engineering QA</h3>
+            <div class="skill-list">
+              <span>Docker Containerization</span>
+              <span>Python &amp; pytest Verification</span>
+              <span>Bash / Shell Test Harnesses</span>
+              <span>AI Trajectory &amp; Diff Auditing</span>
+              <span>Visual Artifact QA</span>
+              <span>Technical Peer Review &amp; Task Repair</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3>Data Management &amp; Storage</h3>
+            <div class="skill-list">
+              <span>SQLite Knowledge Bases</span>
+              <span>Data Validation &amp; Cleaning</span>
+              <span>Metadata Standardization</span>
+              <span>Record Digitization</span>
+              <span>Google Workspace &amp; Inventory Tracking</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3>Leadership &amp; Collaboration</h3>
+            <div class="skill-list">
+              <span>Technical Workshop Facilitation</span>
+              <span>Team Leadership</span>
+              <span>Cross-Functional Communication</span>
+              <span>Event &amp; Program Logistics</span>
+              <span>Async Remote Delivery</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Credentials, Education & Awards -->
+    <section class="section section-alt" id="credentials">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">BACKGROUND</span>
+            <h2 class="section-title">Education, Honors &amp; Recognition</h2>
+          </div>
+        </div>
+
+        <div class="credentials-grid">
+          <div class="credential-card credential-card-wide">
+            <div class="credential-top">
+              <span class="tag tag-accent">Education</span>
+              <span class="mono-label">2022 – 2026</span>
+            </div>
+            <h3>Bachelor of Science in Electronics Engineering</h3>
+            <p class="credential-org">Polytechnic University of the Philippines</p>
+            <div class="honor-badges">
+              <span class="honor-pill">Cum Laude</span>
+              <span class="honor-pill">DOST-SEI Scholar</span>
+            </div>
+          </div>
+
+          <div class="credential-card">
+            <div class="credential-top">
+              <span class="tag">Competition</span>
+              <span class="mono-label">2026</span>
+            </div>
+            <h3>ASEAN AI Hackathon 2026</h3>
+            <p class="credential-org">Participant — Applied AI Prototyping &amp; Problem Solving</p>
+          </div>
+
+          <div class="credential-card">
+            <div class="credential-top">
+              <span class="tag">Program Honor</span>
+              <span class="mono-label">Top 1000</span>
+            </div>
+            <h3>EricssonEdge Academia 3.0</h3>
+            <p class="credential-org">Top 1000 Qualifier — Engineering &amp; Emerging Tech Track</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-copy">
+            <span class="eyebrow">LET’S WORK TOGETHER</span>
+            <h2 class="section-title">Open to Applied AI, Agentic Eval &amp; Software/Data Roles</h2>
+            <p class="section-desc">
+              Based in Metro Manila (UTC+8) and available for full-time, part-time, or contract remote work with flexible daily overlap for US and European teams.
+            </p>
+
+            <div class="contact-details">
+              <div class="contact-item">
+                <span class="mono-label">EMAIL</span>
+                <div class="contact-value-row">
+                  <a href="mailto:frannielsantosiii.01@gmail.com">frannielsantosiii.01@gmail.com</a>
+                  <button type="button" class="copy-chip" data-copy="frannielsantosiii.01@gmail.com">Copy</button>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="mono-label">PHONE</span>
+                <div class="contact-value-row">
+                  <a href="tel:+639666491379">+63 966 649 1379</a>
+                  <button type="button" class="copy-chip" data-copy="+63 966 649 1379">Copy</button>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="mono-label">LOCATION</span>
+                <span>Navotas City, NCR, Philippines (UTC+8)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-actions-box">
+            <h3>Quick Actions</h3>
+            <p>Reach out directly or connect on your preferred platform.</p>
+            <div class="contact-buttons">
+              <a href="mailto:frannielsantosiii.01@gmail.com?subject=Opportunity%20for%20Franniel%20Santos" class="btn btn-primary btn-block">
+                Send an Email
+              </a>
+              <a
+                href="https://www.linkedin.com/in/franniel-iii-santos-89277b290/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary btn-block"
+                id="linkedin-link"
+              >
+                LinkedIn Profile
+              </a>
+              <a
+                href="https://drive.google.com/file/d/1w3A3k1aanJTnRXw1JpIXOVNmBKUU42O3/view?usp=drive_link"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary btn-block"
+                id="capstone-video-link"
+              >
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M8 5.14v14l11-7-11-7z"></path>
+                </svg>
+                Capstone Video Preview
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Franniel III J. Santos. Built for clarity, speed, and zero bloat.</p>
+      <a href="#top" class="footer-top-link">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Case Study Modals -->
+  <div class="modal-backdrop" id="modal-vr-ai" role="dialog" aria-modal="true" aria-labelledby="modal-vr-ai-title" hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="mono-label">CASE STUDY 01 · APPLIED AI &amp; RAG</span>
+          <h3 id="modal-vr-ai-title">BOTANIQ — Multimodal VR Herbarium Museum with Context-Aware AI NPC</h3>
+        </div>
+        <button type="button" class="icon-btn modal-close" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-content">
+        <div class="modal-metrics-row modal-metrics-4">
+          <div><strong>92.57%</strong><span>Exact-Match Accuracy</span></div>
+          <div><strong>1.546s</strong><span>Avg Local Latency</span></div>
+          <div><strong>2,000</strong><span>SQLite Records</span></div>
+          <div><strong>p = .021</strong><span>PAD-Q Gain (n = 35)</span></div>
+        </div>
+
+        <h4>The Challenge</h4>
+        <p>
+          Physical herbaria suffer from limited access and passive engagement (Plant Awareness Disparity), while cloud-hosted chatbots hallucinate specialized botanical records and require constant internet connectivity. We needed a fast, offline-capable AI guide inside Meta Quest 2 VR trained on consumer-grade GPU hardware.
+        </p>
+
+        <h4>What I Built &amp; Led</h4>
+        <ul>
+          <li><strong>Dataset Curation:</strong> Structured 2,000 digitized PUP Herbarium specimens (2011–2019) into clean question-answer pairs, conversational scripts, and step-by-step botanical explanations.</li>
+          <li><strong>Hardware-Aware Fine-Tuning:</strong> Led LoRA fine-tuning of <strong>Qwen 2.5 (0.5B)</strong> using <strong>mixed precision</strong> and <strong>gradient accumulation</strong> to maximize GPU utilization within tight consumer VRAM limits.</li>
+          <li><strong>Local RAG &amp; Multimodal Pipeline:</strong> Connected user queries to a local <strong>SQLite</strong> metadata retriever, injected verified botanical context into Qwen 2.5 (0.5B), and streamed responses through Text-to-Speech (TTS) and Unity NPC animation—averaging <strong>1.546s</strong> end-to-end latency locally.</li>
+          <li><strong>Mixed-Method Evaluation (n = 35):</strong> Tested Exact Match, Latency, System Usability (SUS), User Engagement (UES), Presence (IPQ), and Plant Awareness Disparity (PAD-Q), verifying <strong>92.57% exact-match accuracy</strong> and a statistically significant plant-awareness advantage for Structured Guided Tours (<strong>4.20 vs 3.98, p = .021</strong>).</li>
+        </ul>
+
+        <div class="modal-cta-row">
+          <a
+            href="https://drive.google.com/file/d/1w3A3k1aanJTnRXw1JpIXOVNmBKUU42O3/view?usp=drive_link"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary btn-sm"
+          >
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M8 5.14v14l11-7-11-7z"></path>
+            </svg>
+            Watch Capstone Video Preview
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-agentic-eval" role="dialog" aria-modal="true" aria-labelledby="modal-agentic-eval-title" hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="mono-label">CASE STUDY 02 · NDA-PROTECTED METHODOLOGY</span>
+          <h3 id="modal-agentic-eval-title">Agentic Coding Evaluation &amp; Containerized Benchmarks</h3>
+        </div>
+        <button type="button" class="icon-btn modal-close" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-content">
+        <div class="nda-banner">
+          <strong>Confidentiality Note:</strong> In compliance with DataAnnotation NDA guidelines, this overview describes engineering workflows and transferable technical practices only—no internal project codenames, client names, task IDs, or proprietary models are disclosed.
+        </div>
+
+        <h4>Core Engineering Responsibilities</h4>
+        <ul>
+          <li><strong>Reproducible Task Containerization:</strong> Author Dockerfiles pinned to exact commits and dependency states so multi-step software refactoring and bug-fix benchmarks execute deterministically across machines.</li>
+          <li><strong>Automated Verification &amp; Hardening:</strong> Write Python/<code>pytest</code> and Bash test harnesses plus oracle solutions that test real behavior and edge cases without leaking test internals or allowing shortcut/false passes.</li>
+          <li><strong>Visual Artifact &amp; Trajectory Auditing:</strong> Inspect step-by-step coding agent rollouts, code diffs, and rendered visual artifacts across architecture fit, completeness, tool efficiency, verification rigor, and anti-fabrication standards.</li>
+          <li><strong>Technical Peer Review (Rate &amp; Review):</strong> Audit and repair peer-submitted benchmark packages—fixing flaky tests, environment/packaging defects, and misaligned grading rubrics prior to delivery.</li>
+        </ul>
+
+        <h4>Why This Transfers to Production AI Engineering</h4>
+        <p>
+          Auditing dozens of autonomous agent rollouts sharpens intuition for where LLM coding and tool-calling agents break—silent regressions, weak verification, spec misinterpretation, and fabricated summaries—directly informing how I build and test AI workflows.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-herbarium-data" role="dialog" aria-modal="true" aria-labelledby="modal-herbarium-data-title" hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="mono-label">CASE STUDY 03 · DATA ENGINEERING &amp; HYGIENE</span>
+          <h3 id="modal-herbarium-data-title">PUP Herbarium Record Digitization &amp; Metadata Standardization</h3>
+        </div>
+        <button type="button" class="icon-btn modal-close" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-content">
+        <h4>The Problem</h4>
+        <p>
+          Physical herbarium specimens and legacy records often contain inconsistent formatting, naming variations, and dispersed files that slow down research lookups and make downstream automation error-prone.
+        </p>
+
+        <h4>What I Executed</h4>
+        <ul>
+          <li>Digitized physical specimen entries and enforced standardized metadata fields inside Google Sheets for consistent search and filtering.</li>
+          <li>Validated and cleaned records to resolve missing values, duplicates, and formatting drift.</li>
+          <li>Organized digital specimen assets alongside structured cataloging documentation following institutional handling standards.</li>
+        </ul>
+
+        <h4>Downstream Impact</h4>
+        <p>
+          This hands-on data hygiene directly carried over into my capstone project, enabling a clean 2,000-record local SQLite knowledge base that grounded our VR AI guide’s responses accurately.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Fullscreen Lightbox for BOTANIQ Gallery -->
+  <div class="lightbox-backdrop" id="botaniq-lightbox" role="dialog" aria-modal="true" aria-label="BOTANIQ capstone slide viewer" hidden>
+    <div class="lightbox-shell">
+      <div class="lightbox-topbar">
+        <span class="mono-label" id="lightbox-counter">1 / 8</span>
+        <button type="button" class="icon-btn lightbox-close" id="lightbox-close" aria-label="Close fullscreen gallery">&times;</button>
+      </div>
+
+      <div class="lightbox-media-wrap">
+        <button type="button" class="showcase-nav lightbox-prev" id="lightbox-prev" aria-label="Previous slide">&lsaquo;</button>
+        <img id="lightbox-img" src="assets/botaniq/01-overview.jpg" alt="BOTANIQ slide preview" />
+        <button type="button" class="showcase-nav lightbox-next" id="lightbox-next" aria-label="Next slide">&rsaquo;</button>
+      </div>
+
+      <p class="lightbox-caption" id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
